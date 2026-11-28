@@ -1,5 +1,6 @@
 <p align="center">
-	<img src=".github/Cool_Monkey.png">
+	<a href="#">
+		<img src=".github/Cool_Monkey.png"></a>
 </p>
 
 <H2 align="center">-==[ VioWhitelist ]==-</H2>
