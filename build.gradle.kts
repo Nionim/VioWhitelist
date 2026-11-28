@@ -2,9 +2,10 @@ plugins {
 	id("java")
 }
 
+val projectVersion: String by project
+
 group = "delta.vio.whitelist"
 version = "2.0.0"
-
 
 val jsonVersion: String by project
 
@@ -13,11 +14,13 @@ java {
 }
 
 repositories {
+	mavenLocal()
+	mavenCentral()
 	maven("https://repo.papermc.io/repository/maven-public/")
 }
 
 dependencies {
-	compileOnly("io.papermc.paper:paper-api:1.16.5-R0.1-SNAPSHOT")
+	compileOnly("com.destroystokyo.paper:paper-api:1.16.5-R0.1-SNAPSHOT")
 }
 
 tasks {

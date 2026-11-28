@@ -2,10 +2,9 @@ main: delta.cion.Violet_WhiteList
 api-version: '1.19'
 name: Violet-WhiteList
 version: '${project.version}'
-description: '${project.description}'
-website: https://discord.gg/MEBkvJbe4P
+website: https://www.citory.net
 authors:
-  - Carde2
+  - Citory_
 load: STARTUP
 commands:
   viowl:
