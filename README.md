@@ -22,8 +22,8 @@ Support-List:
         <img src="https://img.shields.io/modrinth/dt/viowhitelist?style=flat-square&logoColor=%23960000&logoSize=64&labelColor=242323"></a>
     <a href="https://modrinth.com/plugin/viowhitelist">
         <img src="https://img.shields.io/modrinth/v/viowhitelist?style=flat-square&labelColor=242323%20"></a>
-    <a href="https://modrinth.com/plugin/viowhitelist">
-        <img src="https://img.shields.io/modrinth/v/viowhitelist?style=flat-square&labelColor=242323%20"></a>
+    <br><a href="https://modrinth.com/plugin/viowhitelist">
+        <img src="https://img.shields.io/modrinth/game-versions/viowhitelist?style=flat-square&logoSize=64&labelColor=242323"></a>
 </p>
 
 ---
