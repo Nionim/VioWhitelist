@@ -29,9 +29,9 @@ Support-List:
 ---
 
 ```txt
-Licensed with FAS1. You can litterally do all with this project.
+Licensed with FAS1. You can literally do anything with this project.
 (If you need to modify the License:
-	You need set another creditals and license name)
+	You need set another credentials and license name)
 ```
 
 ---
