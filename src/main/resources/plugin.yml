@@ -1,7 +1,7 @@
 main: delta.vio.whitelist.VioWhitelist
 api-version: '1.19'
 name: Violet-WhiteList
-version: '${project.version}'
+version: '${version}'
 website: https://www.citory.net
 authors:
     - Citory_
