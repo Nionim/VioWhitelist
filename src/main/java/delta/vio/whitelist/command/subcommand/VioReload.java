@@ -1,31 +1,23 @@
 package delta.vio.whitelist.command.subcommand;
 
-import delta.vio.whitelist.Utils.CmdUtil;
-import delta.vio.whitelist.Utils.Senders;
 import delta.vio.whitelist.VioWhitelist;
+import delta.vio.whitelist.command.AbstractCommand;
 import delta.vio.whitelist.wl.WLUtils;
 import org.bukkit.command.CommandSender;
 
 import static delta.vio.whitelist.Utils.Senders.send;
 import static delta.vio.whitelist.wl.WLUtils.MSG;
 
-public class VioReload implements CmdUtil {
+public class VioReload extends AbstractCommand {
 
-    @Override
-    public String Name() { return "reload";}
+	public VioReload() {
+		super("reload", "violet.whitelist.reload");
+	}
 
-    @Override
-    public boolean hasPerm(CommandSender sender) {return sender.hasPermission("viowl.Reload");}
-
-    @Override
-    public void CmdUse(CommandSender sender, String[] args) {
-        if (sender.hasPermission("viowl.Reload")) {
-            VioWhitelist.getInstance().reloadConfig();
-            send(sender, MSG.getString("Reloaded"));
-            WLUtils.instance = null;
-            WLUtils.instance = new WLUtils();
-        } else {
-            Senders.noPerms(sender);
-        }
-    }
+	@Override
+	protected void execute(CommandSender sender, String[] args) {
+		VioWhitelist.getInstance().reloadConfig();
+		send(sender, MSG.getString("Reloaded"));
+		WLUtils.instance = new WLUtils();
+	}
 }
