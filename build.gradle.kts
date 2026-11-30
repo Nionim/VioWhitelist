@@ -5,7 +5,7 @@ plugins {
 val projectVersion: String by project
 
 group = "delta.vio.whitelist"
-version = "2.0.0"
+version = projectVersion
 
 val jsonVersion: String by project
 
@@ -24,6 +24,12 @@ dependencies {
 }
 
 tasks {
+	processResources {
+		filesMatching("plugin.yml") {
+			expand("version" to projectVersion)
+		}
+	}
+
 	withType<JavaCompile>() {
 		options.encoding = "UTF-8"
 	}
